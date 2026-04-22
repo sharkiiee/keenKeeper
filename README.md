@@ -2,6 +2,8 @@
 
 KeenKeeper is a React + Vite app for tracking and keeping close the people that matter most. The app is built with JavaScript, Tailwind CSS, `react-router-dom`, and `lucide-react` icons.
 
+Its a assignment that a tech lead gave me to create in an hour and i completed.
+
 ## Loader
 
 The app includes a reusable loader component in [src/components/Loader.jsx](src/components/Loader.jsx).
